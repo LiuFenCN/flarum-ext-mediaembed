@@ -85,11 +85,18 @@ php verify.php   # 期望 PASS 25 / FAIL 0（另 1 例负例断言"不嵌"）
 - [Flarum](https://flarum.org) — MIT
 - [s9e/TextFormatter](https://github.com/s9e/TextFormatter) — MIT（MediaEmbed 插件与站点定义机制的提供者 · provider of the MediaEmbed plugin and the site-definition mechanism）
 
-## License
+## License · 许可证
 
-**AGPL-3.0-or-later** — 可自由使用、修改、商用；但若你修改后对外提供服务，必须以相同许可开源你的改动。完整条款见 [LICENSE](LICENSE)。
+本扩展采用 **LiuFenCN NonCommercial Attribution License 1.0**：非商业用途免费，但必须保留并在产品界面 / 关于页展示仓库、作者与联系方式；商业用途需事先取得作者书面授权。完整条款见 [LICENSE](LICENSE)，版权声明见 [NOTICE](NOTICE)，商业授权见 [COMMERCIAL.md](COMMERCIAL.md)。
 
-**AGPL-3.0-or-later** — free to use, modify and commercialize; however, if you modify it and offer it to others as a service, your changes must be released under the same license. See [LICENSE](LICENSE) for the full terms.
+This extension is licensed under the **LiuFenCN NonCommercial Attribution License 1.0**. Noncommercial use is free of charge, provided that the repository, author and contact information are displayed in the product UI / About page; commercial use requires prior written authorization from the author. See [LICENSE](LICENSE), [NOTICE](NOTICE), and [COMMERCIAL.md](COMMERCIAL.md).
+
+- Repository: <https://github.com/LiuFenCN/flarum-ext-mediaembed>
+- Author: LiuFenCN（六六）
+- Contact: 792818521@qq.com
+
+Versions released before 2026-12-30 remain under GNU AGPL-3.0; see [LICENSE-CHANGE.md](LICENSE-CHANGE.md).
+
 
 ## 联系作者 / Contact
 
